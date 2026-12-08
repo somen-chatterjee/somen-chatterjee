@@ -22,10 +22,6 @@ Based in Jaipur, India. Open to senior mobile / cross-platform roles (remote-fri
 - On-device ML (TensorFlow Lite, Core ML)
 - Jetpack Compose deep dives
 
-### Selected public work
-
-> A significant part of my strongest work — hardware integrations, desktop clients, and enterprise apps — lives in company or client repositories.
-
 ### Tech I work with
 
 **Languages:** Kotlin · Dart · Java · Swift (interop) · JavaScript · C++ (host) · Kotlin DSL
