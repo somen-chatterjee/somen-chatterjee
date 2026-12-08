@@ -24,11 +24,7 @@ Based in Jaipur, India. Open to senior mobile / cross-platform roles (remote-fri
 
 ### Selected public work
 
-> A significant part of my strongest work — hardware integrations, desktop clients, and enterprise apps — lives in company or client repositories. The projects below are what I can share publicly.
-
-- 🎯 **[repo-1]** — one-line description of what it does and what's interesting about it
-- 🎯 **[repo-2]** — one-line description
-- 🎯 **[repo-3]** — one-line description
+> A significant part of my strongest work — hardware integrations, desktop clients, and enterprise apps — lives in company or client repositories.
 
 ### Tech I work with
 
